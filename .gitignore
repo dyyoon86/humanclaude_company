@@ -1,0 +1,24 @@
+# Portable Python (downloaded at setup time)
+_portable-python-base/python-embed/
+_portable-python-base/python-3.12.8-embed-amd64.zip
+_portable-python-base/get-pip.py
+
+# Project build outputs
+projects/*/dist/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# OMC state
+.omc/state/
